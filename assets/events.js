@@ -16,20 +16,21 @@
    ========================================================================== */
 window.ATBLISS_EVENTS = {
 
-  /* English /breathwork session: Tuesday, December 1, 2026, 6:30 to 8:00 PM ET */
+  /* English /breathwork session: Thursday, December 17, 2026, 7:00 to 8:30 PM EST */
   'breathwork-en': {
     title: '@ Bliss | Somatic Breathwork Session',
-    start: '2026-12-01T23:30:00Z',
+    start: '2026-12-18T00:00:00Z',
     minutes: 90,
-    zoom: 'aHR0cHM6Ly91czA2d2ViLnpvb20udXMvai84NzA2NDg1OTU2Nj9wd2Q9ZGlJYURBMWV6ajVtTnFETmlXUTZ3aFZsU3BiSllxLjE='
+    zoom: 'aHR0cHM6Ly91czA2d2ViLnpvb20udXMvai85NzQ3NDI3Mjk1P3B3ZD1NRXBETDBOdlpXNWhUbGg1UTB3eGVtMVdVak1yZHowOQ=='
   },
 
-  /* Turkish /tr/breathwork session: Wednesday, November 25, 2026, 21:00 to 22:30 TSİ */
+  /* Turkish /tr/breathwork session: same session as English, shown in US Eastern time:
+     17 Aralık 2026 Perşembe, 19:00 to 20:30 EST */
   'breathwork-tr': {
     title: '@ Bliss | Somatik Nefes Çalışması Seansı',
-    start: '2026-11-25T18:00:00Z',
+    start: '2026-12-18T00:00:00Z',
     minutes: 90,
-    zoom: 'aHR0cHM6Ly91czA2d2ViLnpvb20udXMvai84MjMyMTQ3MTgyND9wd2Q9ME9qc1dvYzFYcVRqR2gwcXduUFh0aFhnU05XOHZ5LjE='
+    zoom: 'aHR0cHM6Ly91czA2d2ViLnpvb20udXMvai85NzQ3NDI3Mjk1P3B3ZD1NRXBETDBOdlpXNWhUbGg1UTB3eGVtMVdVak1yZHowOQ=='
   },
 
   /* Come Breathe With Me (English and Turkish pages share this):

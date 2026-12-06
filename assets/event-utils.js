@@ -29,6 +29,7 @@
     'time-tr':     function (e) { return fmt(e.startDate, 'tr-TR', IST, { hour: '2-digit', minute: '2-digit' }); },
     'end-tr':      function (e) { return fmt(e.endDate, 'tr-TR', IST, { hour: '2-digit', minute: '2-digit' }); },
     'time-et-tr':  function (e) { return fmt(e.startDate, 'tr-TR', NY, { hour: '2-digit', minute: '2-digit' }); },
+    'date-tr-et':  function (e) { return fmt(e.startDate, 'tr-TR', NY, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' }); },
     'minutes':     function (e) { return String(e.minutes); }
   };
 
